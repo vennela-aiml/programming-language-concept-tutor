@@ -1,0 +1,91 @@
+Programming Language Concepts Tutor (PLCT)
+
+An AI-powered learning platform designed to help students understand programming language concepts through interactive explanations and an AI-based virtual tutor.
+
+About the Project
+
+The Programming Language Concepts Tutor (PLCT) is designed to make programming easier for beginners and students. It uses Large Language Model (LLM) techniques and Retrieval-Augmented Generation (RAG) to understand programming-related questions and provide relevant explanations and learning support.
+
+The project focuses on programming languages such as Python, Java, and C++.
+
+Objectives
+
+- Help students understand programming concepts and syntax.
+- Provide clear explanations and suitable code examples.
+- Offer interactive assistance for programming-related questions.
+- Support self-learning and improve problem-solving skills.
+- Make programming education more accessible and effective.
+
+Key Features
+
+- AI-based programming tutor.
+- Interactive question-and-answer interface.
+- RAG-based information retrieval.
+- Programming-document ingestion.
+- Semantic search over stored knowledge.
+- Support for programming-related learning queries.
+
+Technologies Used
+
+Technology| Purpose
+Python| Backend development
+FastAPI| Backend API
+ReactJS| Frontend development
+Vite| Frontend development environment
+Tailwind CSS| User interface styling
+ChromaDB| Vector database
+RAG| Context-based information retrieval
+LLM| AI-generated explanations
+
+How It Works
+
+1. Programming learning materials are provided as PDF documents.
+2. The ingestion process extracts and stores information as searchable chunks.
+3. ChromaDB stores the information used for retrieval.
+4. A student enters a programming-related question.
+5. The system searches for relevant information.
+6. The RAG pipeline uses the retrieved context to generate a response.
+7. The response is displayed through the web interface.
+
+Backend API
+
+The project documentation describes these main API endpoints:
+
+- "POST /api/v1/ingestion/" – Ingests and embeds documentation.
+- "POST /api/v1/chat/" – Handles questions through the RAG pipeline.
+- "POST /api/v1/search/" – Performs semantic search.
+
+API documentation is available through FastAPI's "/docs" and "/redoc" routes when the backend is running.
+
+Project Screenshots
+
+Screenshots of the implemented application can be added here.
+
+Suggested folder:
+
+"screenshots/"
+
+Project Documentation
+
+The project report contains the introduction, objectives, literature survey, system design, implementation, results, conclusion, and future enhancements.
+
+Future Enhancements
+
+- Voice-based assistant.
+- Mobile application support.
+- Support for additional programming languages.
+- Advanced personalized learning features.
+- Cloud-based learning and storage.
+
+Repository Status
+
+This repository currently contains project documentation and screenshots. The original source code is not included at present and may be added later.
+
+Author
+
+Vennela
+Artificial Intelligence and Machine Learning Student
+
+---
+
+This project was developed as an academic project to explore AI-assisted programming education.
